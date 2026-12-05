@@ -1,23 +1,23 @@
 {
-  "version": "1.0.26",
-  "notes": "Zeus v1.0.26. See https://github.com/buggs119/Zeus-Release/releases/tag/v1.0.26",
-  "pub_date": "2026-12-04T07:47:33Z",
+  "version": "1.0.27",
+  "notes": "Zeus v1.0.27. See https://github.com/buggs119/Zeus-Release/releases/tag/v1.0.27",
+  "pub_date": "2026-12-05T04:32:50Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUtMS0xpdGhBUzRBNGN5MmEzaURFTFN1M3JoT2hCTmJWNnk3Y3hLM0R3NG91bFJrVHBMdEEwbHVkaHd5K3ZaTWZOU1dmODZrMW15YXlYdWRzNVBKNHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzcwNDMzCWZpbGU6WmV1c18xLjAuMjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yNgpFZk9PRG42SG9pZVlBZE9tUlZXOVVwYWpoVFpicHZUVFRNVE5BZCtmWnZSL3JXNG5jZGkyZDFKdnVQVEZyeGF1YVQwOVZ0ZlFCMVlXUG00d0IxOS9CUT09Cg==",
-      "url": "https://github.com/buggs119/Zeus-Release/releases/download/v1.0.26/Zeus_1.0.26_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUxIT3l0NnltM2VFSTEwM3QrV2tnWUNqWHFqYnRzZVdTNUhQNkJQcUttWk1ScE5SZjJobS9uT1VsYkFYWTI2cGprb2dpUjlNS2hKclo5dTZhUFhXeHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ0NTU3CWZpbGU6WmV1c18xLjAuMjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yNwpabXhXTjRjYkJtWEkvaDB6WnJqbXl4WEVaMFA0RmhMelJValNubDQybzZkQU9mUHA2OW8vWHFIZUlQQmpJbmN3NXV1ZjYzaVptbEdWWjhObHZtZmJBQT09Cg==",
+      "url": "https://github.com/buggs119/Zeus-Release/releases/download/v1.0.27/Zeus_1.0.27_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUtMS0xpdGhBUzRBNGN5MmEzaURFTFN1M3JoT2hCTmJWNnk3Y3hLM0R3NG91bFJrVHBMdEEwbHVkaHd5K3ZaTWZOU1dmODZrMW15YXlYdWRzNVBKNHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzcwNDMzCWZpbGU6WmV1c18xLjAuMjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yNgpFZk9PRG42SG9pZVlBZE9tUlZXOVVwYWpoVFpicHZUVFRNVE5BZCtmWnZSL3JXNG5jZGkyZDFKdnVQVEZyeGF1YVQwOVZ0ZlFCMVlXUG00d0IxOS9CUT09Cg==",
-      "url": "https://github.com/buggs119/Zeus-Release/releases/download/v1.0.26/Zeus_1.0.26_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUxIT3l0NnltM2VFSTEwM3QrV2tnWUNqWHFqYnRzZVdTNUhQNkJQcUttWk1ScE5SZjJobS9uT1VsYkFYWTI2cGprb2dpUjlNS2hKclo5dTZhUFhXeHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ0NTU3CWZpbGU6WmV1c18xLjAuMjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yNwpabXhXTjRjYkJtWEkvaDB6WnJqbXl4WEVaMFA0RmhMelJValNubDQybzZkQU9mUHA2OW8vWHFIZUlQQmpJbmN3NXV1ZjYzaVptbEdWWjhObHZtZmJBQT09Cg==",
+      "url": "https://github.com/buggs119/Zeus-Release/releases/download/v1.0.27/Zeus_1.0.27_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUE0RDBhVzNMUmpzVmJBUC9QMTVPOUhwcHRwa3VlY1BJak9wRDhSaVhnNjYwT1N1dVNEL1IrMEl0VFR0S0hkL3lhaVROZHozWXAyQkRHanRldDRSNVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzcwMjU5CWZpbGU6WmV1cy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjI2CmtTdDFKblBMZFJqc2xnWC9YZFR5WERFSEsyMzQwZC9EN0NOVytXOXU5YjMrT2NDa0dEV1pmZVZPZ1Z1WTcrUGVWdmV0WllKTExYMVpHK2gxNVozOUJBPT0K",
-      "url": "https://github.com/buggs119/Zeus-Release/releases/download/v1.0.26/Zeus_1.0.26_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUQrY0lpWkxCQ2xqWWFRendqVUwvU1dleVBDQm1LSllwakNXWDB5NldNY0dWcHpobGw4cCtwUWtZVGlqaXhBRUpMc1gzamRPQ0lWZ216RXBEQkFmZWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ1MTQ0CWZpbGU6WmV1cy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjI3CnFLQ2dvZ25yTjU3S1QxOHBuUGQvTGlta2kzUFZYRUxRZ1pYZWNzVFZ6VUR2WTdyQ3FQaW9lZFNueXRBRyt1Y1BoL09RdnRyWndlSm93clc1dnE0d0R3PT0K",
+      "url": "https://github.com/buggs119/Zeus-Release/releases/download/v1.0.27/Zeus_1.0.27_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUE0RDBhVzNMUmpzVmJBUC9QMTVPOUhwcHRwa3VlY1BJak9wRDhSaVhnNjYwT1N1dVNEL1IrMEl0VFR0S0hkL3lhaVROZHozWXAyQkRHanRldDRSNVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzcwMjU5CWZpbGU6WmV1cy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjI2CmtTdDFKblBMZFJqc2xnWC9YZFR5WERFSEsyMzQwZC9EN0NOVytXOXU5YjMrT2NDa0dEV1pmZVZPZ1Z1WTcrUGVWdmV0WllKTExYMVpHK2gxNVozOUJBPT0K",
-      "url": "https://github.com/buggs119/Zeus-Release/releases/download/v1.0.26/Zeus_1.0.26_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUQrY0lpWkxCQ2xqWWFRendqVUwvU1dleVBDQm1LSllwakNXWDB5NldNY0dWcHpobGw4cCtwUWtZVGlqaXhBRUpMc1gzamRPQ0lWZ216RXBEQkFmZWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ1MTQ0CWZpbGU6WmV1cy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjI3CnFLQ2dvZ25yTjU3S1QxOHBuUGQvTGlta2kzUFZYRUxRZ1pYZWNzVFZ6VUR2WTdyQ3FQaW9lZFNueXRBRyt1Y1BoL09RdnRyWndlSm93clc1dnE0d0R3PT0K",
+      "url": "https://github.com/buggs119/Zeus-Release/releases/download/v1.0.27/Zeus_1.0.27_aarch64.app.tar.gz"
     }
   }
 }
