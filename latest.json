@@ -1,23 +1,23 @@
 {
-  "version": "1.0.34",
-  "notes": "Obelisk v1.0.34. See https://github.com/buggs119/Zeus-Release/releases/tag/v1.0.34",
-  "pub_date": "2026-12-09T05:49:43Z",
+  "version": "1.0.35",
+  "notes": "Obelisk v1.0.35. See https://github.com/buggs119/Zeus-Release/releases/tag/v1.0.35",
+  "pub_date": "2026-12-09T06:28:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUo5ZXVlNTR1S3hTeWdWN3REdUV5S1prQ1g0MGJ1a0JTaW95RDJzSnlUTEJWUmd2eDhTYjliM3BMaTk5c0Z3bXRXYmRwc3J5M0VuRUVUZFZpTzdpUWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk1MjM1CWZpbGU6T2JlbGlza18xLjAuMzRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zNApFYmY5a0dCZ1dyR3lQQzFqRVRxZmllZ05UdG96bVM2QkJtVEpBTWZBOVhqZ1VqWis0RkRiYVJuMW9IYmJYY1ZCcEhzQU85S29tdVpKWDJNSmZIOFhBQT09Cg==",
-      "url": "https://github.com/buggs119/Zeus-Release/releases/download/v1.0.34/Obelisk_1.0.34_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUk1VDhCeWVCZXYwWUJIUHFwaFdNaWdqYXZmMXVManNPU0FlNTMzL1B0NVRKc2pmbndmRGl1NEFmTzkyRE5nRHRlOUtJVnRZZWJFNFVXRGxqdElOOWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk3NjY5CWZpbGU6T2JlbGlza18xLjAuMzVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zNQpZZEd3TENjdmYvRUJYektYNGZNeWYrVTRnK01obit4TjR2cXl5YTAvZ0pkRDRMNmZ2M083UDAyNk5xVVQ5cHVNRTJ6ZitGaG9OYlUxMWk5T24vSGhEdz09Cg==",
+      "url": "https://github.com/buggs119/Zeus-Release/releases/download/v1.0.35/Obelisk_1.0.35_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUo5ZXVlNTR1S3hTeWdWN3REdUV5S1prQ1g0MGJ1a0JTaW95RDJzSnlUTEJWUmd2eDhTYjliM3BMaTk5c0Z3bXRXYmRwc3J5M0VuRUVUZFZpTzdpUWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk1MjM1CWZpbGU6T2JlbGlza18xLjAuMzRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zNApFYmY5a0dCZ1dyR3lQQzFqRVRxZmllZ05UdG96bVM2QkJtVEpBTWZBOVhqZ1VqWis0RkRiYVJuMW9IYmJYY1ZCcEhzQU85S29tdVpKWDJNSmZIOFhBQT09Cg==",
-      "url": "https://github.com/buggs119/Zeus-Release/releases/download/v1.0.34/Obelisk_1.0.34_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUk1VDhCeWVCZXYwWUJIUHFwaFdNaWdqYXZmMXVManNPU0FlNTMzL1B0NVRKc2pmbndmRGl1NEFmTzkyRE5nRHRlOUtJVnRZZWJFNFVXRGxqdElOOWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk3NjY5CWZpbGU6T2JlbGlza18xLjAuMzVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zNQpZZEd3TENjdmYvRUJYektYNGZNeWYrVTRnK01obit4TjR2cXl5YTAvZ0pkRDRMNmZ2M083UDAyNk5xVVQ5cHVNRTJ6ZitGaG9OYlUxMWk5T24vSGhEdz09Cg==",
+      "url": "https://github.com/buggs119/Zeus-Release/releases/download/v1.0.35/Obelisk_1.0.35_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUthU2lPeDh0VkVBenlMbmFIWmd2QWFPdExJRGEyRllRYjFXOGVmY1QvRmJYNS8yVlBHVEZhZUU2UnVWa2FVMGR4U3I1eE5UalVuMzRZZHMvcEQ4bncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk0OTE0CWZpbGU6T2JlbGlzay5hcHAudGFyLmd6CXZlcnNpb246MS4wLjM0Cnl6RWZBYWx1U1IvYWFEZmdHUFNPVmVpd1BUbDJyZVdIMDJ0L3VQcEZqRHdDU1J2L3NLbkhtQkxlZzdudTJwRnN0N3JkY2VjSEFUb3JCYmxHY09RWUFnPT0K",
-      "url": "https://github.com/buggs119/Zeus-Release/releases/download/v1.0.34/Obelisk_1.0.34_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYU5yWVVzeENXRHRrQ3haaFFndnRPaGhXSWRJc2VpN0RZaDhsRTBoMWMrZ3FnNThOclhHUDh0bUM5emdnWUlOM0E1aVJySXBobC9nWTRzL0lTMWlDYnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk3MzA5CWZpbGU6T2JlbGlzay5hcHAudGFyLmd6CXZlcnNpb246MS4wLjM1CmdOdUFDbVJmeFd2N1dxZ0RsWkRoOGJjWGhaVmRaWmVTUktlaWQ3MDEyRXE5VUdBNnRBaXd1cTkxRTZEQ3BUc3YxK1pnQU5LYXpPQTlyak9Gd2hVR0JnPT0K",
+      "url": "https://github.com/buggs119/Zeus-Release/releases/download/v1.0.35/Obelisk_1.0.35_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUthU2lPeDh0VkVBenlMbmFIWmd2QWFPdExJRGEyRllRYjFXOGVmY1QvRmJYNS8yVlBHVEZhZUU2UnVWa2FVMGR4U3I1eE5UalVuMzRZZHMvcEQ4bncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk0OTE0CWZpbGU6T2JlbGlzay5hcHAudGFyLmd6CXZlcnNpb246MS4wLjM0Cnl6RWZBYWx1U1IvYWFEZmdHUFNPVmVpd1BUbDJyZVdIMDJ0L3VQcEZqRHdDU1J2L3NLbkhtQkxlZzdudTJwRnN0N3JkY2VjSEFUb3JCYmxHY09RWUFnPT0K",
-      "url": "https://github.com/buggs119/Zeus-Release/releases/download/v1.0.34/Obelisk_1.0.34_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYU5yWVVzeENXRHRrQ3haaFFndnRPaGhXSWRJc2VpN0RZaDhsRTBoMWMrZ3FnNThOclhHUDh0bUM5emdnWUlOM0E1aVJySXBobC9nWTRzL0lTMWlDYnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk3MzA5CWZpbGU6T2JlbGlzay5hcHAudGFyLmd6CXZlcnNpb246MS4wLjM1CmdOdUFDbVJmeFd2N1dxZ0RsWkRoOGJjWGhaVmRaWmVTUktlaWQ3MDEyRXE5VUdBNnRBaXd1cTkxRTZEQ3BUc3YxK1pnQU5LYXpPQTlyak9Gd2hVR0JnPT0K",
+      "url": "https://github.com/buggs119/Zeus-Release/releases/download/v1.0.35/Obelisk_1.0.35_aarch64.app.tar.gz"
     }
   }
 }
